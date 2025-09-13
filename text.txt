@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mobile Zone — मोबाइल शॉप</title>
+  <meta name="description" content="Mobile Zone - नए और रिफर्बिश्ड स्मार्टफोन, एक्सेसरीज़ और सर्विस। कॉल करें: +91 8085959510" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+  <style>
+    /* Reset + basic */
+    *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans","Helvetica Neue",Arial;}
+    body{line-height:1.45;color:#1b1b1b;background:#f7f8fb;padding-bottom:40px;}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:20px;}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{background:#0b74ff;color:#fff;padding:10px 14px;border-radius:8px;font-weight:700;letter-spacing:0.4px}
+    .nav{display:flex;gap:14px;align-items:center}
+    .btn{background:#0b74ff;color:white;padding:10px 14px;border-radius:8px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center;margin:22px 0}
+    .hero h1{font-size:28px;margin-bottom:8px}
+    .hero p{color:#555;margin-bottom:12px}
+    .hero .actions{display:flex;gap:10px}
+    .card{background:white;border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    /* product grid */
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:18px}
+    .product{border-radius:10px;overflow:hidden;background:white}
+    .product img{width:100%;height:170px;object-fit:cover;display:block}
+    .product .info{padding:10px}
+    .price{color:#0b74ff;font-weight:700;margin-top:6px}
+    /* services */
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px}
+    .service{padding:16px;border-radius:10px;background:linear-gradient(180deg,#fff,#fcfcff);border:1px solid #eee}
+    /* contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:18px}
+    .contact-card{padding:16px;border-radius:10px}
+    .contact-list{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+    .phone{display:flex;gap:8px;align-items:center}
+    footer{margin-top:26px;text-align:center;color:#666;font-size:14px}
+    /* responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr; text-align:center}
+      .contact-grid{grid-template-columns:1fr}
+      .nav{display:none}
+    }
+    /* small helpers */
+    .muted{color:#666;font-size:14px}
+    .badge{display:inline-block;background:#eef6ff;color:#0b74ff;padding:6px 10px;border-radius:999px;font-weight:700}
+    .field{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #ddd;font-size:14px}
+    textarea{min-height:100px;resize:vertical}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+    .small{font-size:13px;color:#444}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">Mobile Zone</div>
+        <div>
+          <div style="font-weight:700">Mobile Zone</div>
+          <div class="muted small">Smartphones • Accessories • Repair</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="tel:+918085959510">Call Now</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h1>Mobile Zone पर आपका स्वागत है</h1>
+          <p>नए और रिफर्बिश्ड स्मार्टफोन, ओरिजिनल एक्सेसरीज़ और भरोसेमंद सर्विस। सबसे बढ़िया दाम और आसान EMI विकल्प।</p>
+          <div class="actions">
+            <a class="btn" href="tel:+918085959510">📞 +91 80859 59510</a>
+            <a class="btn" href="https://wa.me/918085959510" target="_blank">💬 WhatsApp</a>
+          </div>
+          <div style="margin-top:12px" class="muted">हमारी दुकान में आने के लिए कॉल करके समय निश्चित कर लें।</div>
+        </div>
+
+        <div style="margin-top:14px">
+          <div class="card">
+            <h3 class="small">Featured Products</h3>
+            <div class="products" id="products">
+              <!-- Product 1 -->
+              <div class="product">
+                <img src="https://via.placeholder.com/600x400?text=Phone+1" alt="Phone 1">
+                <div class="info">
+                  <div style="font-weight:700">Brand X Model A</div>
+                  <div class="muted small">128GB • 6.5" • Dual Camera</div>
+                  <div class="price">₹14,999</div>
+                </div>
+              </div>
+              <!-- Product 2 -->
+              <div class="product">
+                <img src="https://via.placeholder.com/600x400?text=Phone+2" alt="Phone 2">
+                <div class="info">
+                  <div style="font-weight:700">Brand Y Model Pro</div>
+                  <div class="muted small">256GB • 6.7" • Quad Camera</div>
+                  <div class="price">₹29,999</div>
+                </div>
+              </div>
+              <!-- Product 3 -->
+              <div class="product">
+                <img src="https://via.placeholder.com/600x400?text=Phone+3" alt="Phone 3">
+                <div class="info">
+                  <div style="font-weight:700">Refurbished Z</div>
+                  <div class="muted small">64GB • Good Condition • 3 Month Warranty</div>
+                  <div class="price">₹8,999</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div><span class="badge">Open Now</span></div>
+            <div><strong>Contact</strong></div>
+            <div class="muted small">Call / WhatsApp</div>
+            <div style="margin-top:6px">
+              <a class="btn" href="tel:+918085959510">📞 +91 80859 59510</a>
+              <a style="display:inline-block;margin-top:8px" class="btn" href="https://wa.me/918085959510" target="_blank">💬 WhatsApp</a>
+            </div>
+
+            <div style="margin-top:12px">
+              <strong>हम क्या देते हैं</strong>
+              <ul class="muted small" style="margin-top:8px;line-height:1.6">
+                <li>नए और रिफर्बिश्ड फोन</li>
+                <li>ऑथेंटिक केस, चार्जर, स्क्रीन प्रोटेक्टर</li>
+                <li>फास्ट रिपेयर — स्क्रीन, बैटरी, कैमरा</li>
+              </ul>
+            </div>
+
+            <div style="margin-top:10px" class="small muted">लुभावने ऑफ़र और एक्सचेंज बेस्ट प्राइस — स्टोर में पूछें।</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="services">
+      <h2 style="margin-top:8px">Services</h2>
+      <div class="services">
+        <div class="service card">
+          <h4>Screen Replacement</h4>
+          <div class="muted small">Original quality panels, fast turnaround.</div>
+        </div>
+        <div class="service card">
+          <h4>Battery Replacement</h4>
+          <div class="muted small">Original/LG/Samsung compatible batteries.</div>
+        </div>
+        <div class="service card">
+          <h4>Software &amp; Unlock</h4>
+          <div class="muted small">OS updates, virus removal, network unlock.</div>
+        </div>
+        <div class="service card">
+          <h4>Accessories</h4>
+          <div class="muted small">Cases, tempered glass, chargers, earphones.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:16px">
+      <h2>Contact / Location</h2>
+
+      <div class="contact-grid">
+        <div class="contact-card card">
+          <h3>संपर्क जानकारी</h3>
+          <div class="contact-list">
+            <div class="phone">
+              <div style="font-weight:700">Phone:</div>
+              <div><a href="tel:+918085959510">+91 80859 59510</a></div>
+            </div>
+
+            <div class="phone">
+              <div style="font-weight:700">WhatsApp:</div>
+              <div><a href="https://wa.me/918085959510" target="_blank">Chat on WhatsApp</a></div>
+            </div>
+
+            <div>
+              <div style="font-weight:700">Shop Name:</div>
+              <div class="muted small">Mobile Zone</div>
+            </div>
+
+            <div>
+              <div style="font-weight:700">Timing:</div>
+              <div class="muted small">Mon–Sat: 10:00 AM – 8:00 PM</div>
+            </div>
+
+            <div style="margin-top:8px" class="small muted">(दुकान का पता यहाँ जोड़ें — आप चाहें तो मैं आपके दिए पते के साथ वेबसाइट अपडेट कर दूँगा.)</div>
+          </div>
+        </div>
+
+        <div class="contact-card card">
+          <h3>संदेश भेजें</h3>
+
+          <form id="contactForm" onsubmit="sendForm(event)">
+            <div class="field">
+              <label class="small">आपका नाम</label>
+              <input type="text" id="name" required />
+            </div>
+            <div class="field">
+              <label class="small">फोन नंबर</label>
+              <input type="tel" id="phone" required placeholder="+91 12345 67890"/>
+            </div>
+            <div class="field">
+              <label class="small">संदेश</label>
+              <textarea id="message" required>मैं Mobile Zone से संपर्क करना चाहता/चाहती हूँ — कृपया कॉल करें.</textarea>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button class="btn" type="submit">Send Email</button>
+              <a class="btn" href="https://wa.me/918085959510" target="_blank">WhatsApp पर भेजें</a>
+            </div>
+            <div id="formStatus" class="small muted" style="margin-top:8px"></div>
+          </form>
+
+          <script>
+            function sendForm(e){
+              e.preventDefault();
+              const name = document.getElementById('name').value.trim();
+              const phone = document.getElementById('phone').value.trim();
+              const message = document.getElementById('message').value.trim();
+              const subject = encodeURIComponent('Website Contact from ' + name);
+              const body = encodeURIComponent('Name: ' + name + '%0APhone: ' + phone + '%0A%0A' + message);
+              // mailto fallback
+              window.location.href = 'mailto:mobilezone@example.com?subject=' + subject + '&body=' + body;
+              document.getElementById('formStatus').textContent = 'Email client opened — या WhatsApp से तुरंत संदेश भेजें।';
+            }
+          </script>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Mobile Zone — Call: <a href="tel:+918085959510">+91 80859 59510</a> • Designed with ❤️
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      // small interactive: click a product to show quick details (progressive enhancement)
+      document.querySelectorAll('.product').forEach(p=>{
+        p.style.cursor = 'pointer';
+        p.addEventListener('click', ()=> {
+          const title = p.querySelector('div.info div').innerText;
+          const price = p.querySelector('.price').innerText;
+          const confirmMsg = title + ' — ' + price + '\\nCall to buy: +91 80859 59510\\nOpen WhatsApp?';
+          if(confirm(confirmMsg)) window.open('https://wa.me/918085959510','_blank');
+        });
+      });
+    </script>
+  </div>
+</body>
+</html>
